@@ -72,6 +72,6 @@ TODO
 
 ## Adding new recommendations
 
-You can add your own customised recommendation elements to your shop by following the same instructions as in the "Add the recommendation element placeholder manually in the theme" section.
+You can add your own customised recommendation elements to your shop by adding the recommendation placeholder elements in your theme. The placeholders are simple html div elements, e.g. `<div class="nosto_element" id="my-custom-recommendation-id"></div>`.
 
 Note that the element IDs need to match defined element's in Nosto. These you need to create and configure for you're Nosto account by logging in to the [Nosto backend](https://my.nosto.com/).
