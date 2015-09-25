@@ -64,7 +64,9 @@ The file you need to override is `frontend/plugins/nosto_tagging/listing/index.t
     	{include file="frontend/plugins/nosto_tagging/listing/category_tagging.tpl"}
     {/block}
 
-Note that you need to double check that you have both the `frontend_listing_index_listing` and `frontend_index_content` blocks in your theme, and that they are positioned accordingly. If they are not, or you wish to add the recommendations to an other block, you can do so freely. Also note the inclusion of the category tagging, i.e. `{include file="frontend/plugins/nosto_tagging/listing/category_tagging.tpl"}`. This file needs to be included, but it does not matter where on the page it is placed.
+You need to double check that you have both the `frontend_listing_index_listing` and `frontend_index_content` blocks in your theme, and that they are positioned accordingly. If they are not, or you wish to add the recommendations to an other block, you can do so freely.
+
+**Note:** The inclusion of the category tagging, i.e. `{include file="frontend/plugins/nosto_tagging/listing/category_tagging.tpl"}` is required. This file needs to be included, but it does not matter where on the page it is placed.
 
 ## Removing recommendations
 
