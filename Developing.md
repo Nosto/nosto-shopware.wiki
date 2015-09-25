@@ -11,3 +11,5 @@ When developing or testing the module it may be useful to connect it to your loc
 The sample `.env` file can viewed at https://github.com/Nosto/php-sdk/blob/master/.env.example
 
 Note that you can only have one .env file at a time, and if you wish to switch between environments you can copy them into `.env.[environment]` files. This way you can switch the environment by replacing the .env with the correct .env.[environment] file.
+
+**NOTE:** when modifying the backend ExtJS app, you need to either disable the Shopware cache or clear it every time you want to test your new changes.
