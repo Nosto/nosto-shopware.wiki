@@ -8,7 +8,7 @@ Recommendations are by default added to the following pages:
 * The search result page
 * The shopping cart page
 
-**Note:** All recommendation elements are by default appended to the Shopware `frontend_index_content` block in the the theme. 
+**Note:** All recommendation elements are by default appended to the Shopware `frontend_index_content` block in the theme. 
 
 ## Moving recommendations
 
