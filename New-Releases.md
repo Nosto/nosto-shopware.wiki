@@ -11,7 +11,7 @@ When doing new releases of the plugin, you need to check the following:
 3. Double check the Nosto SDK
     * The SDK version is handled via composer, so check you have the correct version installed
 
-In order to publish the new release to the Shopware Community Store, you need to upload a zip archive in the `Plugin Management -> Plugin Overview` section of your Shopware account pages on http://account.shopware.com.
+In order to publish the new release to the Shopware Community Store, you need to upload a zip archive in the `Plugin Management -> Plugin Overview` section of your Shopware account pages on http://account.shopware.com. Edit the existing plugin on the page and navigate to the `Versions` page. There you can upload the zip archive and request a review for it. Shopware uses an automatic code review that has to be ran each time a new version of the plugin is released. After the review has passed, the plugin is automatically released to the Community Store.
 
 To create the zip archive, create a new folder called `Frontend` and then copy whole repository inside it as a folder called `NostoTagging`. Then strip out any unnecessary files and folders, i.e. all hidden files (`.*` recursively), the SDK `tests/_output` and `vendor` folders and the `.env` file.
 
