@@ -68,7 +68,9 @@ Note that you need to double check that you have both the `frontend_listing_inde
 
 ## Removing recommendations
 
-TODO
+If you wish to remove one of the default recommendation elements you can easily do so by going to the plugin configuration page in the backend, and for the correct account toggle of the visibility of the recommendation. These settings are found on the Recommendations page of the account management.
+
+Recommendations that are not visible will not be populated with content by Nosto. The recommendation element placeholder will still be added to the site, but it will remain empty and hidden to the users.
 
 ## Adding new recommendations
 
