@@ -171,7 +171,7 @@ File `Bootstrap.php`
     //		$nostoProduct->addTag2('test_tag2');
     //		$nostoProduct->addTag3('test_tag3');
 
-            // This can be removed when implementing this model, it's here only to
+            // This can be removed when implementing this plugin, it's here only to
             // check that the override works when implemented.
             $nostoProduct->addTag3('nosto');
 
