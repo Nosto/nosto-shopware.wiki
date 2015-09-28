@@ -58,12 +58,12 @@ File `Bootstrap.php`
                 'version' => $this->getVersion(),
                 'label' => $this->getLabel(),
                 'source' => $this->getSource(),
-                'author' => 'Nosto Solutions Ltd',
-                'supplier' => 'Nosto Solutions Ltd',
-                'copyright' => 'Copyright (c) 2015, Nosto Solutions Ltd',
+                'author' => 'Unknown',
+                'supplier' => 'Unknown',
+                'copyright' => 'Copyright (c) 2015, Unknown',
                 'description' => 'Plugin for overriding Nosto default behavior',
-                'support' => 'support@nosto.com',
-                'link' => 'http://nosto.com'
+                'support' => 'support@example.com',
+                'link' => 'http://example.com'
             );
         }
 
