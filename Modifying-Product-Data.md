@@ -119,6 +119,8 @@ File `Bootstrap.php`
         {
             /** @var Shopware_Plugins_Frontend_NostoTagging_Components_Model_Product $nostoProduct */
             $nostoProduct = $args->get('nostoProduct');
+            /** @var \Shopware\Models\Article\Article $article */
+            $article = $args->get('article');
     
             /*
              * Example 1
@@ -131,12 +133,32 @@ File `Bootstrap.php`
              *
              * The tags are string values that can be added to the product.
              */
-    //		$nostoProduct->addTag1('test_tag1');
-    //		$nostoProduct->addTag2('test_tag2');
-    //		$nostoProduct->addTag3('test_tag3');
+            // $nostoProduct->addTag1('test_tag1');
+            // $nostoProduct->addTag2('test_tag2');
+            // $nostoProduct->addTag3('test_tag3');
 
-            // This can be removed when implementing this plugin, it's here only to
-            // check that the override works when implemented.
+            /* 
+             * If you have additional data stored for the product as described in
+             * http://community.shopware.com/Item-open-text-fields_detail_1115_831.html,
+             * you can add them to the Nosto product meta-data like this:
+             */
+            // $attribute = Shopware()
+            //     ->Models()
+            //     ->getRepository('Shopware\Models\Attribute\Article')
+            //     ->findOneBy(array('articleId' => $article->getId()));
+            // if ($attribute) {
+            //     /* 
+            //      * Note the name of the getter method, it has to match your 
+            //      * attribute name. You can add many attributes by duplicating 
+            //      * the line below and changing the getter names accordingly.
+            //      */
+            //     $nostoProduct->addTag2($attribute->getMyAttribute());
+            // }
+
+            /* 
+             * This can be removed when implementing this plugin, it's here only to
+             * check that the override works when implemented.
+             */
             $nostoProduct->addTag3('nosto');
 
             /*
@@ -152,9 +174,9 @@ File `Bootstrap.php`
              *
              * The format is an array containing string values.
              */
-    //		$nostoProduct->setTag1(array('test1_tag1', 'test2_tag1'));
-    //		$nostoProduct->setTag2(array('test1_tag2', 'test2_tag2'));
-    //		$nostoProduct->setTag3(array('test1_tag3', 'test2_tag3'));
+           // $nostoProduct->setTag1(array('test1_tag1', 'test2_tag1'));
+           // $nostoProduct->setTag2(array('test1_tag2', 'test2_tag2'));
+           // $nostoProduct->setTag3(array('test1_tag3', 'test2_tag3'));
 
             /*
              * Example 3
@@ -166,7 +188,7 @@ File `Bootstrap.php`
              *
              * The url must be absolute and includes the protocol (http or https).
              */
-    //		$nostoProduct->setImageUrl('http://example.com/p/example.jpg');
+            // $nostoProduct->setImageUrl('http://example.com/p/example.jpg');
         }
     
         /**
