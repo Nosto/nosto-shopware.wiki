@@ -162,6 +162,52 @@ File `Bootstrap.php`
             $nostoProduct->addTag3('nosto');
 
             /*
+             * Adding product price per reference units to the "tag2" property.
+             *
+             * This can be used to display the price per units in the product
+             * recommendations, e.g. "Inhalt: 100 Gramm (1,199.50€ * / 1000 Gramm)".
+             *
+             * NOTE: this will not work with multi-currency, as the the price is
+             * always tagged in the current displayed currency. For multi-currency
+             * you have to tag the price per unit for all currencies and build the
+             * display logic into the Nosto recommendation template.
+             */
+             $mainDetail = $article->getMainDetail();
+             $unit = $mainDetail->getUnit();
+             // Check that we got both a unit and a price.
+             if ($unit && $nostoProduct->getPrice()) {
+                 // Get the unit name, e.g. "Gramm".
+                 $unitName = $unit->getName();
+                 $purchaseUnit = (int)$mainDetail->getPurchaseUnit();
+                 $referenceUnit = (int)$mainDetail->getReferenceUnit();
+                 // Use the price form the Nosto product, which already has both
+                 // discounts and taxes applied.
+                 $price = $nostoProduct->getPrice()->getPrice();
+                 // Convert the price into the current displayed currency.
+                 // The Nosto product price is always in the base currency.
+                 $price *= $shop->getCurrency()->getFactor();
+                 // Calculate the price per reference units.
+                 $referencePrice = $price / $purchaseUnit * $referenceUnit;
+                 // Format the price string according to Zend standards.
+                 $zendCurrency = new Zend_Currency(
+                     $shop->getCurrency()->getCurrency(),
+                     $shop->getLocale()->getLocale()
+                 );
+                 // Override the currency symbol position with the one configured for
+                 // the Shopware currency object.
+                 $zendCurrency->setFormat(array(
+                     'position' => ($shop->getCurrency()->getSymbolPosition() > 0
+                         ? $shop->getCurrency()->getSymbolPosition()
+                         : 8)
+                 ));
+                 $priceString = $zendCurrency->toCurrency($referencePrice);
+
+                 // Add the tag to the Nosto product,
+                 // e.g. "Inhalt: 100 Gramm (1,199.50€ * / 1000 Gramm)".
+                 $nostoProduct->addTag2("Inhalt: {$purchaseUnit} {$unitName} ({$priceString} * / {$referenceUnit} {$unitName})");
+             }
+
+            /*
              * Example 2
              *
              * Replacing all the tags for "tag1", "tag2" or "tag3" properties.
