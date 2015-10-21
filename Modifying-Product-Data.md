@@ -121,7 +121,9 @@ File `Bootstrap.php`
             $nostoProduct = $args->get('nostoProduct');
             /** @var \Shopware\Models\Article\Article $article */
             $article = $args->get('article');
-    
+            /** @var \Shopware\Models\Shop\Shop $shop */
+            $shop = $args->get('shop');
+
             /*
              * Example 1
              *
