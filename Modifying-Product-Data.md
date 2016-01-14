@@ -8,6 +8,7 @@ The plugin requires only 1 file to work. Below you can find an example plugin wh
 
 File `Bootstrap.php`
 
+```php
     <?php
 
     /**
@@ -259,6 +260,7 @@ File `Bootstrap.php`
             );
         }
     }
+```
 
 Once you've gotten the plugin into your Shopware installation, you should see it inside your Shopware Plugin Manager. Click the `active` button next to the plugin to activate it and clear the shop cache. Now you can start modifying the product information. The changes you make will be taken into use instantly both in the shop frontend (you can view the changes in the handy Nosto debug toolbar when navigating the product pages) and in the backend API requests.
 
