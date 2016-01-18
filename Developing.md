@@ -13,3 +13,13 @@ The sample `.env` file can viewed at https://github.com/Nosto/php-sdk/blob/maste
 Note that you can only have one .env file at a time, and if you wish to switch between environments you can copy them into `.env.[environment]` files. This way you can switch the environment by replacing the .env with the correct .env.[environment] file.
 
 **NOTE:** when modifying the backend ExtJS app, you need to either disable the Shopware cache or clear it every time you want to test your new changes.
+
+Coding Standards
+---
+
+The extension follows the Zend coding standards that come bundled with PHP Code Sniffer. The following warnings can be ignored or disabled:
+
+  1. Warnings about the line length
+  2. Warnings about tab indents (the project uses tab indents)
+
+You can run Code Sniffer using `phpcs --standard=Zend --extensions=php --ignore=vendor .`
