@@ -1,4 +1,4 @@
-**NOTE:** you need version 2.0.0 or higher of the Nosto plugin for this to work.
+**NOTE:** you need version 1.0.4 or higher of the Nosto plugin for this to work.
 
 In order to modify the product data that is sent to Nosto, you need to create your own mini-plugin. Why a new plugin? Because in addition to the product meta-data that is added to your shops frontend, Nosto also uses a server-to-server API to send product information when products are updated in the Shopware backend. This is done to always keep the recommendations up-to-date with the newest information. If you would only override the template file for the meta-data in the frontend, the changes would not affect the API calls form the backend, which would cause Nosto to get conflicting information about the same products.
 
