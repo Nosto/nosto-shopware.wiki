@@ -179,13 +179,13 @@ File `Bootstrap.php`
             // $unit = $mainDetail->getUnit();
             // // Check that we got both a unit and a price.
             // if ($unit && $nostoProduct->getPrice()) {
-            //     // Get the unit name, e.g. "Gramm".
-            //     $unitName = $unit->getName();
-            //     $purchaseUnit = (int)$mainDetail->getPurchaseUnit();
-            //     $referenceUnit = (int)$mainDetail->getReferenceUnit();
+            //     // Get the unit, e.g. "g" for gram.
+            //     $unitName = $unit->getUnit();
+            //     $purchaseUnit = (double)$mainDetail->getPurchaseUnit();
+            //     $referenceUnit = (double)$mainDetail->getReferenceUnit();
             //     // Use the price form the Nosto product, which already has both
             //     // discounts and taxes applied.
-            //     $price = $nostoProduct->getPrice()->getPrice();
+            //     $price = $nostoProduct->getPrice();
             //     // Convert the price into the current displayed currency.
             //     // The Nosto product price is always in the base currency.
             //     $price *= $shop->getCurrency()->getFactor();
