@@ -12,8 +12,6 @@ Recommendations are by default added to the following pages:
 
 ## Moving recommendations
 
-**NOTE:** you need version 2.0.0 or higher of the Nosto plugin for this to work.
-
 In order to move one of the default recommendation blocks, you need to override the template file that outputs them. Shopware supports overriding templates by copying the original file and placing it in your theme folder, keeping the complete file structure the identical to what it is in the plugin.
 
 Example:
