@@ -15,3 +15,20 @@ Creating the account is as easy as clicking the install button on the page. Note
 You can also connect and existing Nosto account to a shop, by using the link below the install button. This will take you to Nosto where you choose the account to connect, and you will then be redirected back where you will see the same configuration screen as when having created a new account.
 
 You should now be able to view the default recommendations in your shops frontend by clicking the preview button on the page.
+
+
+# Plugin Configuration & Feature Flags
+
+To access the plugin configuration page, head to `Configuration` on the top bar, then hit `Basic Settings`
+![image](https://user-images.githubusercontent.com/2778820/44520912-09112500-a6da-11e8-8d09-4104a830f188.png)
+
+On the left bar, uncollapse the `Additional Settings` key, and hit the `Personalization For Shopware` item.
+On the right panel you can flick the feature flags. <br>
+
+#### Custom Fields
+This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
+
+
+![screen shot 2018-08-23 at 13 40 59](https://user-images.githubusercontent.com/2778820/44521103-9e141e00-a6da-11e8-90b6-1ea9650676d2.png)
+
+
