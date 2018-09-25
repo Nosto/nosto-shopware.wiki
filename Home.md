@@ -33,4 +33,4 @@ Open Software License ("OSL") v3.0
 
 ## Dependencies
 
-Shopware < 5.4.x
+Shopware < 5.5.x
