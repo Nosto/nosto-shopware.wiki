@@ -38,7 +38,7 @@ This option enables sending product attributes as custom fields to Nosto. The in
 
 For example, you might sell a shoe with different sizes. The size option might have many options ranging from 37 to 42. The variations will be different single products with the desired size.
 
-Once variations are enabled, you will be able to preview by navigating any product page and previewing it by appending `nostodebug=true` to the URLs query string.
+Once variations are enabled, you will be able to preview by navigating to any product page and appending `nostodebug=true` to the URLs query string.
 
 
 ![image](https://user-images.githubusercontent.com/2778820/46149650-72ed9300-c273-11e8-9a64-b4856ada17d3.png)
