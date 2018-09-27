@@ -6,4 +6,5 @@
   * [Overriding Product Data](Overriding-Product-Data)
   * [Developing & Contributing](Developing)
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
+  * [Multi Currency](Multi-Currency-(Exchange-Rates))
 * [FAQ](FAQ)
