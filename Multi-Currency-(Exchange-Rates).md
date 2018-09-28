@@ -1,4 +1,4 @@
-![2.2.0](https://img.shields.io/badge/nosto-2.2.0-green.svg)
+![2.2.0-RC1](https://img.shields.io/badge/nosto-2.2.0-RC-1-red.svg)
 
 Nosto supports multiple currencies by dynamically converting the catalog prices using your store's exchange rates.
 
