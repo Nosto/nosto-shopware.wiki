@@ -5,7 +5,7 @@
   * [Managing Recommendations](Managing-Recommendations)
   * [Overriding Product Data](Overriding-Product-Data)
 * Features
-  * Variations (Configurable Products)
+  * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * Add to Cart
   * Customer Group Pricing
   * Supplier Cost & Inventory Level
