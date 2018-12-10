@@ -9,7 +9,7 @@
   * [Add to Cart](Add-to-Cart)
   * Customer Group Pricing
   * [Supplier Cost & Inventory Level](Supplier-Cost-&-Inventory-Level)
-  * Restore Cart Link
+  * [Restore Cart Link](Restore-Cart-Link)
   * Ratings & Reviews
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
   * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
