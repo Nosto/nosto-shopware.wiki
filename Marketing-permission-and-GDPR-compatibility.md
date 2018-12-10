@@ -6,5 +6,4 @@ By default Nosto's extension uses Shopware's newsletter subscription as a source
 
 ![customer_account___english](https://user-images.githubusercontent.com/2778820/38422547-d0a19c38-39b3-11e8-9acc-c832fd0be302.png)
 
-
-If your store has a custom process for gathering marketing permissions or the default logic explained above doesn't fit for your store, you can extend Nosto's Shopware extension and amend your logic to the extension. Please read more detailed instructions below.
+If your store has a custom process for gathering marketing permissions or the default logic explained above doesn't fit for your store, you can extend Nosto's Shopware extension and amend your logic to the extension. Please read more detailed instructions in our guide on [overriding the customer data](https://github.com/Nosto/nosto-shopware/wiki/Overriding-Customer-Data).
