@@ -1,8 +1,12 @@
-In order to modify marketing permission detection you must create a small Shopware plugin. Similarly to  [Overriding Product Data](https://github.com/Nosto/nosto-shopware/wiki/Overriding-Product-Data), you need to create a `Boostrap.php` file and add a lister who will modify the data that is sent to Nosto.
+**NOTE:** you need version 2.1.0 or higher of the Nosto plugin for this to work.
 
-## Required files and configurations
+In order to modify the customer data that is sent to Nosto, you need to create your own mini-plugin. Why a new plugin? All Nosto objects - including the product, customer, order, category - when built, dispatch events that can be hooked into and overridden. We recommend reading up on [Shopware's Event System](https://developers.shopware.com/developers-guide/event-guide/).
 
-##### 1. The Bootstrap File `Bootstrap.php`
+The plugin requires a single file to work. Below you can find an example plugin which you can simply copy and paste into your Shopware plugins folder inside your installation. Let's call the module `My Nosto`. First, create a folder, `MyNosto`, inside your Shopware plugins folder, i.e. `SHOPWARE/engine/Shopware/Plugins/Local/Frontend/MyNosto`. Then copy paste the file below into that new folder.
+
+**NOTE:** if you cannot make changes directly inside your Shopware installation, you can create a `Frontend/MyNosto` folder structure locally on your own computer and put the file inside the `MyNosto` folder, after which you create a zip archive of the `Frontend` folder that you can then upload in your Shopware backend like any other plugin.
+
+File `Bootstrap.php`
 
 ```php
 <?php
