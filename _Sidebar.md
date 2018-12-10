@@ -4,7 +4,14 @@
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Managing Recommendations](Managing-Recommendations)
   * [Overriding Product Data](Overriding-Product-Data)
-  * [Developing & Contributing](Developing)
+* Features
+  * Variations (Configurable Products)
+  * Add to Cart
+  * Customer Group Pricing
+  * Supplier Cost & Inventory Level
+  * Restore Cart Link
+  * Ratings & Reviews
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
-  * [Multi Currency](Multi-Currency-(Exchange-Rates))
+  * [Multi Currency (Exchange Rates)](Multi-Currency-(Exchange-Rates))
 * [FAQ](FAQ)
+* [Developing & Contributing](Developing)
