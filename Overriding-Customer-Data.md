@@ -1,10 +1,6 @@
-In order to modify the customer data that is sent to Nosto, you need to create your own mini-plugin. Why a new plugin? All Nosto objects - including the product, customer, order, category - when built, dispatch events that can be hooked into and overridden. We recommend reading up on [Shopware's Event System](https://developers.shopware.com/developers-guide/event-guide/).
+In order to modify the customer data that is sent to Nosto, you need to create your own plugin. Please read the basics on [how to extend or override data in Nosto extension](https://github.com/Nosto/nosto-shopware/wiki/Overriding-or-extending-functionalities)
 
-![2.1.0](https://img.shields.io/badge/nosto-2.1.0-green.svg)
-
-The plugin requires a single file to work. Below you can find an example plugin which you can simply copy and paste into your Shopware plugins folder inside your installation. Let's call the module `My Nosto`. First, create a folder, `MyNosto`, inside your Shopware plugins folder, i.e. `SHOPWARE/engine/Shopware/Plugins/Local/Frontend/MyNosto`. Then copy paste the file below into that new folder.
-
-**NOTE:** if you cannot make changes directly inside your Shopware installation, you can create a `Frontend/MyNosto` folder structure locally on your own computer and put the file inside the `MyNosto` folder, after which you create a zip archive of the `Frontend` folder that you can then upload in your Shopware backend like any other plugin.
+For modifying Nosto's customer data you must register hook **`onNostoTaggingComponentsModelCustomerAfterLoad`** and implement corresponding action method. Below is an example of how your `MyNosto` class could look like.
 
 File `Bootstrap.php`
 
