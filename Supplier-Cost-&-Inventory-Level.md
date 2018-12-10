@@ -1,6 +1,6 @@
 Nosto supports supplier costs and inventory level. The supplier-cost and inventory-level metadata can be used for creating advanced recommendation rules to promote products with a high margin or low-stock products.
 
-![3.0.0](https://img.shields.io/badge/nosto-3.0.0-green.svg)
+![1.2.0](https://img.shields.io/badge/nosto-1.2.0-green.svg)
 
 The supplier-cost and inventory-level of a product are considered sensitive information and therefore does not exist in the page tagging, and instead, are sent over a secure API.
 
