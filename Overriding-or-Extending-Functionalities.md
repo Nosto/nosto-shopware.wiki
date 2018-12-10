@@ -1,6 +1,6 @@
 You can extend the functionality of Nosto module and modify what data is sent to Nosto.
 
-In order to extend Nosto module, you must create a small Shopware plugin. This way, you can override the data in product model, order model or any other functionality provided by Nosto module.
+In order to extend Nosto module, you must create a small Shopware plugin. This way, you can override the data in product model, order model or any other functionality provided by Nosto module. All Nosto objects - including the product, customer, order, category - when built, dispatch events that can be hooked into and overridden. We recommend reading up on [Shopware's Event System](https://developers.shopware.com/developers-guide/event-guide/).
 
 ![2.1.0](https://img.shields.io/badge/nosto-2.1.0-green.svg)
 
