@@ -101,7 +101,7 @@ class Shopware_Plugins_Frontend_MyNosto_Bootstrap extends Shopware_Components_Pl
      *
      * The event arguments will always include:
      *
-     * - "nostoCustomer" the Shopware_Plugins_Frontend_NostoTagging_Components_Customer_Product
+     * - "nostoCustomer" the Shopware_Plugins_Frontend_NostoTagging_Components_Model_Customer
      *
      * Modifying the customer object will directly reflect on the data that is
      * sent to Nosto. The object has a public API of setter methods to modify
@@ -148,14 +148,12 @@ class Shopware_Plugins_Frontend_MyNosto_Bootstrap extends Shopware_Components_Pl
 
 Once you've gotten the plugin into your Shopware installation, you should see it inside your Shopware Plugin Manager. Click the `active` button next to the plugin to activate it and clear the shop cache. Now you can start modifying the product information. The changes you make will be taken into use instantly both in the shop frontend (you can view the changes in the handy Nosto debug toolbar when navigating the product pages) and in the backend API requests.
 
-How does it work? The Nosto plugin will dispatch an event called `Shopware_Plugins_Frontend_NostoTagging_Components_Model_Product_AfterLoad` whenever the product is loaded for frontend or backend tasks. By listening to this event you add/modify the product before it is used, and thus your changes will be included when the data is sent to Nosto.
+How does it work? The Nosto plugin will dispatch an event called `Shopware_Plugins_Frontend_NostoTagging_Components_Model_Customer_AfterLoad` whenever the customer is loaded for frontend or backend tasks. By listening to this event you can override the object before it is used, and thus your changes will be included when the data is sent to Nosto.
 
 ## Verifying
 
 Once you have overridden the customer model and customised whatever fields you may need, you should verify that it, in fact, working as expected.
 
-A simple way to verify that the changes are working would be to view any product page with the Nosto debug-mode enabled. The debug mode can be enabled by adding the query parameter `nostodebug=true` to the end of any URL. This will cause a helpful debug toolbar to appear where you can view the product data on the page. For more information on the debug-toolbar, please refer to this guide titled [Nosto Debug Toolbar](https://support.nosto.com/get-started/nosto-debug-toolbar/) in our Support Center.
-
-If you were to extend the product model using the example given above, you would see that the "Tags" field in the debug-toolbar will read "nosto".
+A simple way to verify that the changes are working would be to log in as a customer and view any page with the Nosto debug-mode enabled. The debug mode can be enabled by adding the query parameter `nostodebug=true` to the end of any URL. This will cause a helpful debug toolbar to appear where you can view the product data on the page. For more information on the debug-toolbar, please refer to this guide titled [Nosto Debug Toolbar](https://support.nosto.com/get-started/nosto-debug-toolbar/) in our Support Center.
 
 **NOTE:** Please note that in order to verify the changes using the debug-toolbar, you must have a Nosto account for the given store.
