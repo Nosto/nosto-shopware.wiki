@@ -8,7 +8,7 @@
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * Add to Cart
   * Customer Group Pricing
-  * Supplier Cost & Inventory Level
+  * [Supplier Cost & Inventory Level](Supplier-Cost-&-Inventory-Level)
   * Restore Cart Link
   * Ratings & Reviews
   * [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
