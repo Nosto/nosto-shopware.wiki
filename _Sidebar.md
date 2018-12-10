@@ -4,6 +4,7 @@
   * [Varnish & Full-Page Caches](Varnish-and-Full-Page-Caches)
   * [Managing Recommendations](Managing-Recommendations)
   * [Overriding Product Data](Overriding-Product-Data)
+  * [Overriding Customer Data](Overriding-Customer-Data)
 * Features
   * [Variations (Configurable Products)](Variations-(Configurable-Products))
   * [Add to Cart](Add-to-Cart)
