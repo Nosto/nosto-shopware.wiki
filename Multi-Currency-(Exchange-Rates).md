@@ -1,7 +1,6 @@
-![2.2.0-RC1](https://img.shields.io/badge/nosto-2.2.0-red.svg)
-
 Nosto supports multiple currencies by dynamically converting the catalog prices using your store's exchange rates.
 
+![2.2.0-RC1](https://img.shields.io/badge/nosto-2.2.0-red.svg)
 
 If your shop view allows retailers to purchase in multiple currencies, the extension will use Shopware exchange rates to make the conversion.
 
