@@ -2,7 +2,7 @@ Nosto supports a quick-buy function straight from within its recommendations. Th
 
 ![2.1.0](https://img.shields.io/badge/nosto-2.1.0-green.svg)
 
-> **Note:** The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts.
+**Note:** The function definition is a part of the extension and is automatically added to all pages. You do not need to define the function or include any additional scripts.
 
 In order to do this, you two arguments must be passed to the `Nosto.addSkuToCart` method.
 
