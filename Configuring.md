@@ -69,6 +69,6 @@ It is recommended that you use a production-grade full-page caching mechanism (F
 
 #### Multi-Currency
 
-See own article about multi-currency feature in [Multi-Currency](https://github.com/Nosto/nosto-shopware/wiki/Multi-Currency-(Exchange-Rates))
+See own article about multi-currency feature in [Multi-Currency](Multi-Currency-(Exchange-Rates))
 
 
