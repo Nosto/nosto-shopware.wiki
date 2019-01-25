@@ -1,4 +1,5 @@
 ## How does the tax calculation work ![2.3.2](https://img.shields.io/badge/nosto-2.3.2-green.svg)
+
 Nosto follows the same logic for product prices than Shopware. If you configure a store's customer group to be displayed products including taxes ("Gross price displayed in frontend:") Nosto products will be also tagged including taxes. If you leave this checkbox (see screenshot below) empty the prices will displayed without taxes and Nosto product prices will be tagged without taxes.   
     
 ![shopware_5_4_0_dev__rev__290328060__-_backend__c__shopware_ag](https://user-images.githubusercontent.com/15191701/51747544-82aaa600-20b2-11e9-92ba-72b68aa3532a.png)
