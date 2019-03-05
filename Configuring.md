@@ -25,6 +25,11 @@ To access the plugin configuration page, head to `Configuration` on the top bar,
 On the left bar, uncollapse the `Additional Settings` key, and hit the `Personalization For Shopware` item.
 On the right panel you can flick the feature flags. <br>
 
+#### Customer tagging
+If you don't want Nosto to collect email addresses or other personal data about the logged in users you can disable the customer tagging from Nosto module's settings  
+
+<img width="858" alt="shopware_5_4_0__rev__e5287519e6__-_backend__c__shopware_ag" src="https://user-images.githubusercontent.com/15191701/53796909-c27c6d00-3f3d-11e9-850f-5dab84c9d43d.png">
+
 #### Custom Fields
 This option enables sending product attributes as custom fields to Nosto. The information is present on the tagging and in the page source, but hidden. If this option is disabled, the information is removed from the page source code.
 
