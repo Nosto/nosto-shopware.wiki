@@ -6,7 +6,7 @@ The rating values can also be used to show star-ratings in your recommendation a
 
 ## Enabling / Disabling Rating-Value & Review-Count Metadata
 
-The ratings and reviews metadata collection are **enabled by default**. 
+The rating and review metadata collection is always on and does not have a corresponding toggle.
 
 ## Verifying
 
