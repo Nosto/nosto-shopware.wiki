@@ -36,7 +36,7 @@ This option enables sending product attributes as custom fields to Nosto. The in
 
 ###### What are SKU's?
 
-For example, you might sell a shoe with different sizes. The size option might have many options ranging from 37 to 42. The SKUs will be different single products with the desired size. Another common name for an SKU in this context is variation. To avoid confusion with Nosto price variations we use the term SKU in this document. 
+For example, you might sell a shoe with different sizes. The size option might have many options ranging from 37 to 42. The SKUs will be different single products with the desired size. Another common term for an SKU in this context is variation. To avoid confusion with Nosto price variations we use the term SKU in this document. 
 
 Once SKUs are enabled, you will be able to preview by navigating to any product page and appending `nostodebug=true` to the URLs query string.
 
