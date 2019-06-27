@@ -33,4 +33,4 @@ Open Software License ("OSL") v3.0
 
 ## Dependencies
 
-Shopware < 5.5.x
+Nosto Tagging extension can be used with Shopware versions up to 5.5.x
